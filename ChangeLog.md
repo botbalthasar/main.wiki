@@ -1,5 +1,9 @@
 The complete list of the ChangeLog for the bot.
 
+## 12/6/17
+* Changed []randomrgb to []randomcolor.
+* []randomcolor now display hex values.
+
 ## 12/5/17
 * Added []randomrgb command.
 * Added ability for BOB to ban guilds from using the bot.
