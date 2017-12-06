@@ -2,6 +2,8 @@ The complete list of the ChangeLog for the bot.
 
 ## 12/5/17
 * Added []randomrgb command.
+* Added ability for BOB to ban guilds from using the bot.
+* Added ability for BOB to ban users from using the bot in ANY guild.
 
 ## 12/4/17
 * Added []putin command.
