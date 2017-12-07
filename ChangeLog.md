@@ -3,6 +3,8 @@ The complete list of the ChangeLog for the bot.
 ## 12/6/17
 * Changed []randomrgb to []randomcolor.
 * []randomcolor now display hex values.
+* Added welcome/bye logs.
+* Added []welcome-bye command to create the welcome-bye logs text channel.
 
 ## 12/5/17
 * Added []randomrgb command.
