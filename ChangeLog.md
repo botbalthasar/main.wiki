@@ -1,5 +1,8 @@
 The complete list of the ChangeLog for the bot.
 
+## 12/7/17
+* Changed the look of []serverinfo up a little bit.
+
 ## 12/6/17
 * Changed []randomrgb to []randomcolor.
 * []randomcolor now display hex values.
