@@ -1,5 +1,8 @@
 The complete list of the ChangeLog for the bot.
 
+## 12/8/17
+* You can no longer send discord.gg links.
+
 ## 12/7/17
 * Changed the look of []serverinfo up a little bit.
 
