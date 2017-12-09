@@ -1,5 +1,8 @@
 The complete list of the ChangeLog for the bot.
 
+## 12/9/17
+* Bug fixes.
+
 ## 12/8/17
 * You can no longer send discord.gg links.
 * Added purge command.
